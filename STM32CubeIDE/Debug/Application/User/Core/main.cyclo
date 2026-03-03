@@ -1,0 +1,5 @@
+C:/Users/rjrei/Documents/Test/Test Blnk State Machine/Core/Src/main.c:66:5:main	7
+C:/Users/rjrei/Documents/Test/Test Blnk State Machine/Core/Src/main.c:143:6:SystemClock_Config	3
+C:/Users/rjrei/Documents/Test/Test Blnk State Machine/Core/Src/main.c:191:13:MX_USART2_UART_Init	2
+C:/Users/rjrei/Documents/Test/Test Blnk State Machine/Core/Src/main.c:224:13:MX_GPIO_Init	1
+C:/Users/rjrei/Documents/Test/Test Blnk State Machine/Core/Src/main.c:266:6:Error_Handler	1
